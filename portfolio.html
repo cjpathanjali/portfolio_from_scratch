@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cj portfolio</title>
+        <link rel="stylesheet" href="style1.css">
+    </head>
+    <body>
+        <div class="navbar">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">projects</a>
+            <a href="#resume">Resume</a>
+            <a href="#git">GitHub</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+            <div class="section" id="about">
+            <h2>About Me</h2>
+            <p>i have completed my BE in CSE from srm trp </p>
+        </div>
+        <div class="section" id="skills">
+            <h2>skills</h2>
+            <p>HTML,CSS,PYTHON,SQL</p>
+        </div> 
+        <button class="btn" onclick="toggle()">Show/Hide Projects</button>
+    <div class="section" id="projects">
+        <h2>Projects</h2>
+        <p id="project1">personal profile Website (HTML,CSS,JS)</p>
+        <p id="project2">Energy predictor Website</p>
+    </div>
+    <div class="section" id="resume">
+        <h2>Resume</h2>
+        <a href="Pathanjali_Resume.pdf" target="_blank" ><button class="btn">Download Resume</button></a>
+    </div>
+    <div class="section" id="git">
+        <h2>Git Hub</h2>
+        <button class="btn"onclick="redirect()">Visit GitHub</button>
+    </div>
+    <div class="section" id="contact">
+            <h2>Contact</h2>
+            <p>Email:pathanjalisrm@gmail.com</p>
+        </div> 
+    <button class="btn" onclick="git()">Git</button>
+    <button class="btn" onclick="cj()">Details</button>
+    <button class="btn" onclick="changeText()">Project Current Status</button>
+    <button class="btn" onclick="reload()">Reload Page</button>
+    <script src="script.js"></script>
+    </body>
+</html>
